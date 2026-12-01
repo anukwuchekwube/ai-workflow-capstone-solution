@@ -17,6 +17,7 @@ countries combined or for any of the top-10 countries by revenue.
 | `Dockerfile` | containerised API |
 
 ## Setup
+The data is in the course starter repo: https://github.com/aavail/ai-workflow-capstone
 
 Put the course data in `data/cs-train/` and `data/cs-production/`, then:
 

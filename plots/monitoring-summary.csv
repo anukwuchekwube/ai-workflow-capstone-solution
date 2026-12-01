@@ -1,0 +1,2 @@
+tag,days_monitored,model_rmse,baseline_rmse,model_mae,mean_actual
+all,99,48118.673220475226,64248.070305596506,36225.06254289196,240353.48939393938
